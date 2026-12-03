@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/home_advice.png" alt="&#x27;Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.&#x27;"/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/dark_water.png" alt="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that&#x27;s water is much larger than the fraction of your body that&#x27;s dark matter."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'</sub>
+            <sub>The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
