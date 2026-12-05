@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/dark_water.png" alt="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that&#x27;s water is much larger than the fraction of your body that&#x27;s dark matter."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/canal_construction.png" alt="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.</sub>
+            <sub>It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
