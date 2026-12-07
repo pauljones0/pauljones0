@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/canal_construction.png" alt="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/metacleaner.png" alt="UPDATE: I&#x27;m reading the metacleaner&#x27;s maintenance manual and I&#x27;ve learned something very upsetting."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.</sub>
+            <sub>UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
