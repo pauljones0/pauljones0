@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/metacleaner.png" alt="UPDATE: I&#x27;m reading the metacleaner&#x27;s maintenance manual and I&#x27;ve learned something very upsetting."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/restrictions.png" alt="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.</sub>
+            <sub>Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
