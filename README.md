@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/restrictions.png" alt="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/bank_exchange.png" alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.</sub>
+            <sub>Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
