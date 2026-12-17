@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/helicopter_tree_trimming.png" alt="While &#x27;laser eye surgery&#x27; was at one time a contender for the title, &#x27;helicopter eye surgery&#x27; never made it far, as some quickly-halted experiments showed it was NOT the best way to do that."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/internet_friends.png" alt="Hello, internet friends."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.</sub>
+            <sub>Hello, internet friends.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
