@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/internet_friends.png" alt="Hello, internet friends."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/monthly.png" alt="I don&#x27;t see why they say to do a test restore from backup so often. A lot of the time it doesn&#x27;t work and we lose everything!"/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>Hello, internet friends.</sub>
+            <sub>I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
