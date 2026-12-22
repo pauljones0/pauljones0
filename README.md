@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/monthly.png" alt="I don&#x27;t see why they say to do a test restore from backup so often. A lot of the time it doesn&#x27;t work and we lose everything!"/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/landing_rockets.png" alt="It&#x27;s just that it&#x27;s not on the aerospace licensing exam for Earth, so we never had to learn it."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!</sub>
+            <sub>It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
