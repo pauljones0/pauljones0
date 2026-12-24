@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/landing_rockets.png" alt="It&#x27;s just that it&#x27;s not on the aerospace licensing exam for Earth, so we never had to learn it."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/observatory.png" alt="And we keep having to swivel the telescope to avoid the sun. I&#x27;m gonna try to switch to the shift with lots of little stars instead of one big one."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.</sub>
+            <sub>And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
