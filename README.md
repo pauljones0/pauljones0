@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/observatory.png" alt="And we keep having to swivel the telescope to avoid the sun. I&#x27;m gonna try to switch to the shift with lots of little stars instead of one big one."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.</sub>
+            <sub>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
