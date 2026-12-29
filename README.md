@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/leap_seconds.png" alt="Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we&#x27;ll be back on schedule."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</sub>
+            <sub>Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
