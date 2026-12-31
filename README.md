@@ -50,14 +50,14 @@
     <tr>
       <td align="center">
               <!-- START_XKCD_IMG -->
-            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/leap_seconds.png" alt="Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we&#x27;ll be back on schedule."/></a>
+            <a href="https://xkcd.com/" target="_blank"><img src="https://imgs.xkcd.com/comics/full_control.png" alt="Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all."/></a>
             <!-- END_XKCD_IMG -->
       </td>
     </tr>
     <tr>
       <td align="center">
               <!-- START_XKCD_ALT -->
-            <sub>Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.</sub>
+            <sub>Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.</sub>
             <!-- END_XKCD_ALT -->
       </td>
     </tr>
